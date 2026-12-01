@@ -41,8 +41,14 @@ As of right now she holds just a bachelor's degree but would like to pursue a ma
 
 # EXPERIENCE
 
+## Jabil — AI Quality Engineer I
+St. Petersburg, FL | October 2026 - Present
+- Automating quality and developing continuous improvement methods with Microsoft applications
+   (Excel, SharePoint, Outlook, Power Automate) and Python to upgrade existing capabilities and reduce manual work by 25%.
+- Serving as site point of contact for data and logistics (JOS+) to deliver data reporting for daily standups and weekly quality and technical improvement meetings.
+
 ## Jabil — Programmer Analyst Intern
-St. Petersburg, FL | June 2026 – Present
+St. Petersburg, FL | June 2026 – October 2026
 - Co-developed an AI document translation app for global use, cutting pre-existing
   third-party contract costs by $100K+.
 - Collaborated with the GenAI Lead to optimize AI agents with MCP (Model Context
